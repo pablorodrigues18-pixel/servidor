@@ -1,0 +1,2 @@
+# servidor
+eos mine carai
